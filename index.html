@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Varq — Nothing leaves the page</title>
-<meta name="description" content="Varq is a privacy-first document manager and on-device AI assistant. No account, no cloud, no compromise. Get in touch or read the Privacy Policy.">
+<title>Varq: private PDF tools and document AI for Android</title>
+<meta name="description" content="Private PDF tools for Android: a document scanner, an encrypted vault and document AI that runs on your phone. No account, no cloud.">
 <meta name="color-scheme" content="light dark">
 <meta name="referrer" content="no-referrer">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#edf1f6">
@@ -29,6 +29,23 @@
 <link rel="preload" href="site/fonts/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="site/fonts/InstrumentSerif-Regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="site/varq.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Varq",
+  "alternateName": "Varq: Private Document AI",
+  "description": "Private PDF tools for Android: a document scanner, an encrypted vault and document AI that runs on your phone. No account, no cloud.",
+  "url": "https://rohitt-dev.github.io/varq-web/",
+  "image": "https://rohitt-dev.github.io/varq-web/site/apple-touch-icon.png",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Android 11 or later",
+  "installUrl": "https://play.google.com/store/apps/details?id=com.varq.app",
+  "downloadUrl": "https://play.google.com/store/apps/details?id=com.varq.app",
+  "isAccessibleForFree": false,
+  "author": { "@type": "Person", "name": "Rohit Tiwari" }
+}
+</script>
 <script>
 (function(d){d.classList.add("js");try{var t=localStorage.getItem("varq-theme")||localStorage.getItem("mb-theme");if(t==="light"||t==="dark"){d.dataset.theme=t;var m=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<m.length;i++){m[i].removeAttribute("media");m[i].setAttribute("content",t==="dark"?"#070e1b":"#edf1f6")}}}catch(e){}})(document.documentElement);
 </script>
@@ -74,7 +91,8 @@
         <h1 id="top">Nothing leaves the page.</h1>
         <p class="hero__lede">Varq is a privacy-first document manager and AI assistant that runs entirely on your device — no account, no cloud, no compromise.</p>
         <div class="hero__actions">
-          <a class="btn" href="privacy-policy.html">Read the privacy policy</a>
+          <a class="store" href="https://play.google.com/store/apps/details?id=com.varq.app&amp;referrer=utm_source%3Dvarq-web%26utm_medium%3Dwebsite%26utm_campaign%3Dhome-badge"><img src="site/google-play-badge.png" width="186" height="72" alt="Get it on Google Play"></a>
+          <a class="btn btn--quiet" href="privacy-policy.html">Read the privacy policy</a>
           <a class="btn btn--quiet" href="#contact">Get in touch</a>
         </div>
       </div>
@@ -88,7 +106,7 @@
           <li>
             <svg aria-hidden="true" focusable="false"><use href="#f-vault"/></svg>
             <h3>Encrypted Vault</h3>
-            <p>AES-256-GCM encryption for your most sensitive files, locked behind biometrics or a PIN.</p>
+            <p>AES-256-GCM encryption for your most sensitive files, unlocked with your master key or fingerprint.</p>
           </li>
           <li>
             <svg aria-hidden="true" focusable="false"><use href="#f-docs"/></svg>
@@ -166,12 +184,13 @@
   </main>
 
   <footer class="foot">
-    <span>Site updated <time datetime="2026-10-04">October 4, 2026</time></span>
+    <span>Site updated <time datetime="2026-12-16">December 16, 2026</time></span>
     <nav class="foot__links" aria-label="Pages">
       <a href="privacy-policy.html">Privacy Policy</a>
       <a href="terms.html">Terms of Use</a>
       <a href="#contact">Contact</a>
     </nav>
+    <p class="foot__legal">Google Play and the Google Play logo are trademarks of Google LLC.</p>
   </footer>
 </div>
 <script src="site/varq.js" defer></script>

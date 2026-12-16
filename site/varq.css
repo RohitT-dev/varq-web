@@ -472,6 +472,21 @@ main:focus,
   margin-top: clamp(26px, 3vw, 40px);
 }
 
+/* Google's badge file carries 41px of clear space on a 646×250 canvas; at 186×72 that is
+   ~12px a side, pulled back here so the visible badge lines up with the 48px buttons. */
+.store {
+  display: inline-flex;
+  justify-content: center;
+  margin: -12px;
+}
+.store img {
+  width: 186px;
+  height: 72px;
+}
+.store:focus-visible {
+  outline-offset: -9px;
+}
+
 /* ── Home: sections ───────────────────────────────────────────────────────── */
 .part {
   display: grid;
@@ -934,6 +949,10 @@ th:last-child {
 .foot a:hover {
   text-decoration-color: currentColor;
 }
+.foot__legal {
+  flex-basis: 100%;
+  font-size: 0.8125rem;
+}
 
 /* ── 404 ──────────────────────────────────────────────────────────────────── */
 .lost {
@@ -1133,7 +1152,8 @@ th:last-child {
   }
 }
 @media (max-width: 520px) {
-  .hero__actions .btn {
+  .hero__actions .btn,
+  .store {
     flex: 1 1 100%;
   }
 }
