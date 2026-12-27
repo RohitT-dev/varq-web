@@ -19,9 +19,9 @@
 <meta property="og:image" content="https://rohitt-dev.github.io/varq-web/site/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Varq: Nothing leaves the page.">
+<meta property="og:image:alt" content="Varq: Your documents never leave your phone.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image:alt" content="Varq: Nothing leaves the page.">
+<meta name="twitter:image:alt" content="Varq: Your documents never leave your phone.">
 
 <link rel="icon" href="site/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="site/favicon-32.png" sizes="32x32" type="image/png">
@@ -89,7 +89,7 @@
         <header class="paper__head">
           <h1>Privacy Policy</h1>
           <p class="paper__lede">Varq is built to work entirely on your device. This page explains, in plain language, what that means for your privacy — what we collect (almost nothing), where your data lives (only on your device), and what control you have over it (all of it).</p>
-          <p class="paper__date">Effective <time datetime="2026-09-24">September 24, 2026</time></p>
+          <p class="paper__date">Effective <time datetime="2026-12-27">December 27, 2026</time></p>
           <ul class="assurances" role="list">
           <li><svg aria-hidden="true" focusable="false"><use href="#i-check"/></svg><span>No account required</span></li>
           <li><svg aria-hidden="true" focusable="false"><use href="#i-check"/></svg><span>No cloud sync</span></li>
@@ -102,7 +102,7 @@
       <span class="clause__no" aria-hidden="true">1</span>
       <div class="clause__body">
       <h2>What Varq is, and isn't</h2>
-      <p>Varq — <em>"Nothing leaves the page"</em> — is a local-first document manager. Your files, notes, vault contents, and AI conversations are stored on your device and processed by an AI model that also runs on your device. We don't operate a server that stores, or even sees, your content, because there isn't one.</p>
+      <p>Varq is a local-first document manager: your documents never leave your phone. Your files, notes, vault contents, and AI conversations are stored on your device and processed by an AI model that also runs on your device. We don't operate a server that stores, or even sees, your content, because there isn't one.</p>
       <p>This policy covers the limited information the app does touch, the permissions it asks for and why, and how you stay in control of your data.</p>
       </div>
     </section>
@@ -110,10 +110,15 @@
     <section class="clause" id="what-we-dont-collect">
       <span class="clause__no" aria-hidden="true">2</span>
       <div class="clause__body">
-      <h2>No account, no analytics, no tracking</h2>
+      <h2>No account, and no tracking of what you do</h2>
       <p>Varq does not ask you to create an account, and does not collect, transmit, or store your documents, notes, vault contents, or AI chat history anywhere outside your device.</p>
-      <p>Varq contains no advertising software, no behavioural analytics, and no crash-reporting service. Nothing tracks which documents you open, what you write, what you ask the AI, or how you move around the app.</p>
-      <p>There is one narrow exception, described in full under "Third-party services" below: Google's on-device text-recognition library, bundled in the app, sends small, anonymous technical diagnostics to Google. That data never includes your documents, notes, chats, file names, or anything you type, and it is not linked to you.</p>
+      <p>Varq has no behavioural analytics of its own and no crash-reporting service. We do not track which documents you open, what you write, what you ask the AI, or how you move around the app.</p>
+      <p>There are two narrow exceptions, described in full under "Third-party services" below:</p>
+      <ul>
+        <li><strong>Text recognition.</strong> Google's on-device text-recognition library, bundled in the app, sends small, anonymous technical diagnostics to Google.</li>
+        <li><strong>Ads you choose to watch.</strong> The free version of Varq has daily limits. When you reach one, you can tap to watch an ad for more. Only then does Google's ad service receive the technical information it needs to show the ad. Varq Pro has no limits and no ads.</li>
+      </ul>
+      <p>Neither ever includes your documents, notes, chats, questions, file names, or anything you type.</p>
       <p>If any of this changes, this policy will be updated first, and the change will be described in the app's release notes.</p>
       </div>
     </section>
@@ -152,7 +157,7 @@
             <tr role="row"><td role="cell">Microphone</td><td role="cell">Only used when you choose to record: a voice message to the AI assistant, or a voice note. Audio is processed on your device and is never uploaded.</td></tr>
             <tr role="row"><td role="cell">Biometric / fingerprint</td><td role="cell">To unlock the app with your fingerprint or face instead of typing a PIN, if you turn on App Lock. Varq only receives a pass/fail result from Android — never your fingerprint or face data.</td></tr>
             <tr role="row"><td role="cell">Notifications</td><td role="cell">To let you know when a background task — like indexing a large document, or a scheduled AI analysis — has finished.</td></tr>
-            <tr role="row"><td role="cell">Internet and network state</td><td role="cell">To download the on-device AI model files, and for the anonymous diagnostics described under "Third-party services". Never used to upload your content.</td></tr>
+            <tr role="row"><td role="cell">Internet and network state</td><td role="cell">To download the on-device AI model files, to show an ad you asked for, to check a Varq Pro purchase with Google Play, and for the anonymous diagnostics described under "Third-party services". Never used to upload your content.</td></tr>
             <tr role="row"><td role="cell">Background work (foreground service, keep-awake, start-on-boot)</td><td role="cell">So a long on-device task isn't stopped part-way: a background AI analysis of your documents (only if you turn it on, and only while charging) runs as a visible foreground service, the phone stays awake during a large model download, and scheduled analysis resumes after your phone restarts. This is processing on your own device, not syncing with any server.</td></tr>
           </tbody>
         </table>
@@ -165,8 +170,9 @@
       <span class="clause__no" aria-hidden="true">6</span>
       <div class="clause__body">
       <h2>Data sharing</h2>
-      <p>We don't sell, rent, or share your documents, notes, chats, or personal information with anyone — we can't, because we never receive them. Varq contains no advertising software and no data-broker integrations.</p>
-      <p>The only information that leaves your device automatically is the anonymous technical diagnostics described under "Third-party services", which go to Google, and standard connection details that any download reveals to the server you download from.</p>
+      <p>We don't sell, rent, or share your documents, notes, chats, or personal information with anyone — we can't, because we never receive them. Varq has no data-broker integrations.</p>
+      <p>The only information that leaves your device without you asking is the anonymous technical diagnostics described under "Third-party services", which go to Google, and standard connection details that any connection reveals to the server it reaches, such as when Varq downloads a model or checks a purchase with Google Play.</p>
+      <p>If you tap to watch an ad, Google's ad service collects the technical information listed under "Third-party services" and uses it to show and measure the ad and to prevent fraud. Varq asks Google for ads that are not based on your interests, and does not use your phone's advertising ID.</p>
       <p>If you tap Share or Export, you are choosing to send that file or text to an app and recipient you pick through Android's share sheet. That is your action, and Varq doesn't see where it goes.</p>
       <p>The same is true when you report an AI answer or write to us: the message is sent by your own email app, and we receive only what is in that email, including your email address.</p>
       </div>
@@ -177,7 +183,7 @@
       <div class="clause__body">
       <h2>Data retention &amp; deletion</h2>
       <p>You control retention entirely: delete a document, note, or Vault item at any time from within the app, and it's gone from your device. Settings also includes a panic action that destroys the Vault's encryption key, making Vault files permanently unreadable. Uninstalling Varq removes all of its local data along with it.</p>
-      <p>The diagnostics described under "Third-party services" are anonymous and not tied to you or to any account, so there is nothing we can look up or delete on your behalf. Google keeps them under its own retention policy.</p>
+      <p>The diagnostics and ad information described under "Third-party services" go to Google, not to us, so there is nothing we can look up or delete on your behalf. Google keeps them under its own retention policy.</p>
       <p>If you email us, including to report an AI answer, we keep that email only as long as we need it to deal with your message, and we delete it sooner if you ask.</p>
       <p>Your Vault and app-lock credentials are deliberately excluded from your device's automatic cloud backup, so they won't reappear if you restore a device backup onto a new phone. Because everything lives only on your device, we strongly recommend keeping your own backups of anything important to you — if a device is lost, damaged, or reset, we have no copy to recover it from.</p>
       </div>
@@ -197,7 +203,7 @@
       <span class="clause__no" aria-hidden="true">9</span>
       <div class="clause__body">
       <h2>Children's privacy</h2>
-      <p>Varq is not directed at children under 13, and we do not knowingly collect personal information from children — in practice, since the app collects no personal information from anyone, this is true by construction. Any age you enter in your profile stays on your device. If you believe a child has used the app in a way that concerns you, contact us using the details below.</p>
+      <p>Varq is not directed at children under 13, and we do not knowingly collect personal information from children — we have no account system and never receive what you put in the app. Any age you enter in your profile stays on your device. If you believe a child has used the app in a way that concerns you, contact us using the details below.</p>
       </div>
     </section>
 
@@ -205,7 +211,7 @@
       <span class="clause__no" aria-hidden="true">10</span>
       <div class="clause__body">
       <h2>Your rights &amp; choices</h2>
-      <p>Many privacy laws (like the GDPR and CCPA) give you rights to access, correct, export, or delete your personal data. Because Varq never collects or stores your data anywhere but your own device, you already have complete, direct control over all of it — there's no request process, because there's no separate copy for us to act on. Opening the app and editing or deleting something <em>is</em> the whole process. The anonymous diagnostics in "Third-party services" aren't linked to you and can't be looked up by us, but if you have a question about them you can write to us below. If you have emailed us, you can ask us to delete that correspondence.</p>
+      <p>Many privacy laws (like the GDPR and CCPA) give you rights to access, correct, export, or delete your personal data. Because Varq never collects or stores your data anywhere but your own device, you already have complete, direct control over all of it — there's no request process, because there's no separate copy for us to act on. Opening the app and editing or deleting something <em>is</em> the whole process. The information Google receives under "Third-party services" never reaches us and can't be looked up by us, but if you have a question about it you can write to us below. Where the law asks for your consent before an ad, Varq shows Google's consent form first, and you can change your answer later in Settings, under Varq Pro, in "Ad privacy choices". If you have emailed us, you can ask us to delete that correspondence.</p>
       <p>If you are in the European Economic Area, the United Kingdom, or a US state with a privacy law, you also have the right to complain to your local data-protection authority. The anonymous diagnostics are processed by Google to keep the app working, which is a legitimate interest, and may be transferred internationally under Google's own safeguards.</p>
       </div>
     </section>
@@ -214,14 +220,20 @@
       <span class="clause__no" aria-hidden="true">11</span>
       <div class="clause__body">
       <h2>Third<span class="hy">-</span>party services</h2>
-      <p>Varq has no server of its own. The app talks to the network for exactly two reasons, listed here in full.</p>
+      <p>Varq has no server of its own. The app talks to the network for the reasons listed here, and no others.</p>
        <h3>1. Downloading the AI model files — Hugging Face</h3>
       <p>The first time you use the AI features (and again if you switch model builds or a model file is missing), Varq downloads the model files from Hugging Face's public hosting at huggingface.co. These are plain file downloads: the request contains no information about you, your documents, or your questions. Hugging Face, like any web server, can see standard connection information such as your IP address, under <a href="https://huggingface.co/privacy" rel="noopener">its own privacy policy</a>. After the download, the AI features run offline.</p>
        <h3>2. Text recognition — Google ML Kit</h3>
       <p>When you scan a page or import an image, Varq reads the text with Google's ML Kit text-recognition library. The recognition models are built into the app and the image is processed entirely on your device — it is not sent to Google. Google states that the ML Kit SDK itself sends limited technical diagnostics to Google — device model and OS version, the app's package name and version, a per-installation identifier that is not intended to identify you or your device, performance figures (such as processing time) and error codes — over an encrypted connection, under <a href="https://developers.google.com/ml-kit/android-data-disclosure" rel="noopener">Google's ML Kit data disclosure</a>. It does not include the image or the text found in it.</p>
-       <h3>Google Play</h3>
+       <h3>3. Ads you choose to watch — Google AdMob</h3>
+      <p>The free version of Varq limits how many AI messages and conversions you can use in a day. At a limit you can tap to watch an ad and get more. Varq does not contact Google's ad service until you tap, there are no banners and no ads that start by themselves, and if you have Varq Pro you never see one.</p>
+      <p>When you do tap, Google's Mobile Ads software shows the ad and collects your IP address (which can be used to estimate your general location), how you interact with the ad and basic app activity such as app launch, technical diagnostics about the ad software and the app, and identifiers for the app or device such as the app set ID. It is sent over an encrypted connection and used by Google and its advertising partners to show and measure ads and to prevent fraud, under <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">Google's explanation of how it uses information from apps that use its services</a>. Varq asks for ads that are not based on your interests, removes the permission to read your phone's advertising ID, and never sends anything from your documents, notes, chats or searches with the request.</p>
+       <h3>4. Buying Varq Pro — Google Play</h3>
+      <p>Varq Pro is a single purchase handled by Google Play, which processes the payment under its own terms. Varq asks Google Play whether you own Pro and keeps that answer on your phone. We never see your card or bank details. In our Play Console we can see the order itself, such as its number, date, price and country, like any app on Google Play.</p>
+      <p>If you installed Varq before the free version existed, you get Pro without buying it. Varq works this out on your phone from the date the app was first installed; that date is not sent anywhere. A new phone or a reinstall loses it; if you then email us your Google Play order number, we use it only to check your purchase and send you a code for Pro.</p>
+       <h3>Installing from Google Play</h3>
       <p>If you installed Varq from Google Play, Google separately collects installation, purchase and — if you have chosen to share diagnostic data with Google — crash and performance information (Android vitals) under its own privacy policy. Varq has no visibility into, or control over, that, and cannot see any of your content in it.</p>
-       <p class="note">We do not receive, store or have access to the diagnostics in (2); they go directly from the app to Google. We list them so nothing that leaves your device is a surprise.</p>
+       <p class="note">We do not receive, store or have access to the information in (2) and (3); it goes directly from the app to Google. We can see totals from the ads, such as how many were shown and what they earned, but not who watched them. We list all of it so nothing that leaves your device is a surprise.</p>
       </div>
     </section>
 
@@ -251,7 +263,7 @@
   </div>
 
   <footer class="foot">
-    <span>Privacy Policy, effective September 24, 2026</span>
+    <span>Privacy Policy, effective December 27, 2026</span>
     <nav class="foot__links" aria-label="Pages">
       <a href="terms.html">Terms of Use</a>
       <a href="./">Home</a>
